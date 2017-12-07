@@ -60,3 +60,6 @@
 			<artifactId>spring-security-core</artifactId>
 			<version>${org.springsecurity-version}</version>
 		</dependency>
+
+## 초기 설정 (web.xml)
+

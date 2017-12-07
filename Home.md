@@ -54,3 +54,8 @@ spring security 등록
 	<version>${org.springsecurity-version}</version>
 </dependency>
 
+		<dependency>
+			<groupId>org.springframework.security</groupId>
+			<artifactId>spring-security-core</artifactId>
+			<version>${org.springsecurity-version}</version>
+		</dependency>

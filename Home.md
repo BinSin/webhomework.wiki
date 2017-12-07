@@ -6,6 +6,7 @@
 ## 초기 설정 (pom.xml)
 
 롬복 등록
+
 <dependency>
 	<groupId>org.projectlombok</groupId>
 	<artifactId>lombok</artifactId>
@@ -14,6 +15,7 @@
 </dependency>
 
 spring jdbc 등록
+
 <dependency>
 	<groupId>org.springframework</groupId>
 	<artifactId>spring-jdbc</artifactId>
@@ -21,6 +23,7 @@ spring jdbc 등록
 </dependency>
 
 commons dbcp2 등록
+
 <dependency>
 	<groupId>org.apache.commons</groupId>
 	<artifactId>commons-dbcp2</artifactId>
@@ -35,6 +38,7 @@ mysql connector 등록
 </dependency>
 
 hibernate validator 등록
+
 <!-- hibernate-validator -->
 <dependency>
 	<groupId>org.hibernate.validator</groupId>
@@ -43,6 +47,7 @@ hibernate validator 등록
 </dependency>
 
 spring security 등록
+
 <dependency>
 	<groupId>org.springframework.security</groupId>
 	<artifactId>spring-security-config</artifactId>

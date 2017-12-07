@@ -7,12 +7,12 @@
 
 롬복 등록
 
-<dependency>
-	<groupId>org.projectlombok</groupId>
-	<artifactId>lombok</artifactId>
-	<version>1.16.16</version>
-	<scope>provided</scope>
-</dependency>
+ <dependency>
+	 <groupId>org.projectlombok</groupId>
+  	 <artifactId>lombok</artifactId>
+	 <version>1.16.16</version>
+ 	 <scope>provided</scope>
+ </dependency>
 
 spring jdbc 등록
 
